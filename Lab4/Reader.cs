@@ -58,7 +58,7 @@ namespace Lab4
         {
             if (borrowedBooks.Count == 0)
             {
-                Console.WriteLine("  Орендованих книг немає.");
+                Console.WriteLine("Орендованих книг немає.");
                 return;
             }
 
